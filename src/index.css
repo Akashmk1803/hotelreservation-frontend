@@ -1,0 +1,199 @@
+/* General page */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  margin: 0;
+  padding: 20px;
+  color: #333;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 950px;
+  margin: 40px auto;
+  padding: 35px 30px;
+  border-radius: 16px;
+
+  /* Glass effect */
+  background: rgba(255, 255, 255, 0.15); /* light transparency */
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+
+  color: #fff; /* white text for better contrast */
+}
+
+
+/* Title */
+.title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Legend */
+.legend {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+.legend-box {
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
+  display: inline-block;
+  margin-right: 6px;
+}
+.legend-box.available {
+  background: #2ecc71;
+}
+.legend-box.booked {
+  background: #e74c3c;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+
+input[type="number"] {
+  padding: 8px;
+  width: 70px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: center;
+}
+input[type="number"]:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+/* Buttons */
+.btn {
+  background: #3498db;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.btn:hover {
+  background: #2980b9;
+}
+.btn.reset {
+  background: #e74c3c;
+}
+.btn.reset:hover {
+  background: #c0392b;
+}
+.btn.random {
+  background: #27ae60;
+}
+.btn.random:hover {
+  background: #1e8449;
+}
+
+/* Error message */
+.error {
+  color: #e74c3c;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Hotel Grid */
+.floor {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.floor-label {
+  width: 80px;
+  font-weight: bold;
+  font-size: 14px;
+  color: #000000;
+}
+
+/* Room Boxes */
+.room {
+  width: 45px;
+  height: 45px;
+  margin: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #333333;   /* 🔹 Always black text */
+  background: #2ecc71; /* available = green */
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.room.booked {
+  background: #e74c3c; /* booked = red */
+  color: #333333;      /* 🔹 black text on red */
+}
+
+.room:hover {
+  transform: scale(1.1);
+}
+
+/* Booking Info */
+.booking-info {
+  margin-top: 20px;
+  background: #ecf0f1;
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 16px;          /* 🔹 bigger base font */
+  font-weight: bold;        /* 🔹 bold text */
+  color: #000000;           /* Always black text */
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;       /* center align */
+}
+
+.booking-info h3 {
+  margin: 0 0 12px 0;
+  font-size: 20px;          /* 🔹 larger heading */
+  font-weight: 900;         /* 🔹 extra bold */
+  color: #2c3e50;
+}
+
+/* Highlight booked rooms */
+.booked-room {
+  display: inline-block;
+  background: #3498db;   /* nice blue badge */
+  color: #fff;
+  padding: 4px 8px;
+  margin: 3px;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+/* Travel Time Badge */
+.travel-time {
+  display: inline-block;
+  background: #27ae60;   /* green badge */
+  color: #fff;
+  padding: 4px 10px;
+  margin-left: 8px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
