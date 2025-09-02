@@ -1,3 +1,5 @@
+const API_BASE = "https://hotel-backend-2vnj.onrender.com/api/hotel";
+
 import { useState, useEffect } from "react";
 import "./index.css";
 
@@ -13,7 +15,7 @@ export default function App() {
   }, []);
 
   function refreshAvailability() {
-    fetch("http://localhost:8080/api/hotel/availability")
+    fetch(`${API_BASE}/availability`)
       .then((res) => res.json())
       .then((data) => setAvailability(data))
       .catch((err) => console.error("Error loading availability:", err));
@@ -27,7 +29,7 @@ export default function App() {
     }
     setError("");
 
-    fetch(`http://localhost:8080/api/hotel/book/${roomsToBook}`, {
+    fetch(`${API_BASE}/book/${roomsToBook}`, {
       method: "POST",
     })
       .then((res) => res.json())
@@ -39,7 +41,7 @@ export default function App() {
   }
 
   function resetHotel() {
-    fetch("http://localhost:8080/api/hotel/reset", { method: "POST" }).then(
+    fetch(`${API_BASE}/reset`, { method: "POST" }).then(
       () => {
         setBookedInfo(null);
         setError("");
@@ -49,7 +51,7 @@ export default function App() {
   }
 
   function randomOccupancy() {
-    fetch("http://localhost:8080/api/hotel/random", { method: "POST" }).then(
+    fetch(`${API_BASE}/random`, { method: "POST" }).then(
       () => {
         setBookedInfo(null);
         setError("");
